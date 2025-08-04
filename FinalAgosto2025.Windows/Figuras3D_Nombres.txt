@@ -1,0 +1,10 @@
+﻿Cubo|Madera|5.0
+Esfera|Vidrio|4.2
+Cilindro|Metal|3.0|7.0
+Cubo|Plástico|3.5
+Esfera|Vidrio|6.0
+Cilindro|Madera|2.8|10.5
+Cubo|Metal|4.1
+Esfera|Plástico|5.5
+Cilindro|Vidrio|4.0|6.0
+Cubo|Madera|6.0
